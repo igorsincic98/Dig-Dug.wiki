@@ -5,7 +5,7 @@ Bienvenue sur l'index du Game Design Document de Dig Dug (1982)
    * But de jeu
 ## Mécanique
 ### Déplacement
-Le personnage de taizo hori peut se déplacer horizontalement et verticalement sous terre dans la zone affiché, sauf si il rencontre un roché sur sa route. En se déplaçant celui-ci creuse des galeries automatiquement en avançant. À noter qu'il ne peut se déplacer qu'a l'ohrizontale à la surface. Une fois les tunnels creusés ils sont empruntable par le personnage et les ennemis.
+Le personnage de Dig Dug peut se déplacer horizontalement et verticalement sous terre dans la zone affiché, sauf si il rencontre un roché sur sa route. En se déplaçant celui-ci creuse des galeries automatiquement en avançant. À noter qu'il ne peut se déplacer qu'a l'ohrizontale à la surface. Une fois les tunnels creusés ils sont empruntable par le personnage et les ennemis.
 ### Ennemis
 il y a 2 type ennemis patrouillant dans des tunnels présent dès le début du niveau. Ils ont 2 possibilité dans sortir : 
 * Si le joueur creuse et atteint le tunnel ou ce trouve l'ennemie
