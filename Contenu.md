@@ -12,7 +12,7 @@ si le joueur creuse et atteint le tunnel ou ce trouve l'ennemie. <br>
 Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autre tunnel. <br> <br>
 Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en utilisant les tunnels creusés par le joueur, dans se cas de figure, l'ennemi va patrouiller dans le tunnel puis prendre en chasse le joueur quand il le trouvera.<br>
 ### Fygars
-![Fygars](https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749)
+![Fygars](https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749)<br>
 Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur pour l'éliminer
 ## Fin de partie
 ## Univers
