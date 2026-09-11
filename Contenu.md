@@ -9,7 +9,7 @@ Le personnage de Dig Dug peut se déplacer horizontalement et verticalement sous
 ### Ennemis
 il y a 2 type ennemis patrouillant dans des tunnels présent dès le début du niveau. Ils ont 2 possibilité dans sortir : 
  * Si le joueur creuse et atteint le tunnel ou ce trouve l'ennemie
- * Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autre tunnel.
+ - Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autre tunnel.
 Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en utilisant les tunnels creusés par le joueur, dans se cas de figure, l'ennemi va patrouiller dans le tunnel puis prendre en chasse le joueur quand il le trouvera.
 ## Fin de partie
 ## Univers
