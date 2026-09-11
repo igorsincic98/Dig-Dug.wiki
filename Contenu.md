@@ -19,8 +19,12 @@ Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur 
 Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'éliminer. Si il suis le joueur pendant un certain temps, il augmentera ça vitesse.
 ### Élimination des énnemis
 Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'.
+
 ### Rocher
+
 ### score
+
 ## Fin de partie
+
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"></div>
 ## Univers
