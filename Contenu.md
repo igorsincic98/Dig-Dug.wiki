@@ -1,7 +1,7 @@
 Bienvenue sur l'index du Game Design Document de Dig Dug (1982)
 
 # Introduction
-## Concept
+## [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
    * But de jeu
 ## Mécanique
 ### Déplacement
