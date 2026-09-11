@@ -15,9 +15,6 @@ Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en
 ![Fygars](https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749)<br>
 Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flamme peuvent traverser les fines parois
 ### Pooka
-![Pooka](https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035)
 ## Fin de partie
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"></div>
 ## Univers
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
