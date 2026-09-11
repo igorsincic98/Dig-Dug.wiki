@@ -17,7 +17,7 @@ Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur 
 ### Pooka
 ![Pooka](https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035)
 ## Fin de partie
-<div align=center><p>coucou</p></div>
+<div align=center>![Pooka](https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035)![Pooka](https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035)</div>
 ## Univers
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
