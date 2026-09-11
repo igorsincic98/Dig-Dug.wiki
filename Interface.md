@@ -4,4 +4,4 @@ L'interface du jeu est minimaliste, comme beaucoup jeux de l'époque. Il n'y a q
 3. Le niveau (round) actuel, en bas à droite de l'écran, aussi représenté dans l'environnement du jeu par les fleurs plantées.
 4. Les vies restantes du joueur en jeu, en bas à gauche de l'écran.
 5. Petit élément d'interface temporaire, un texte "Player X Ready" au centre de l'écran disparaît une fois que Dig Dug a pris sa place au centre du niveau.
-<img width="705" height="947" alt="HUD-legend" src="https://github.com/user-attachments/assets/93abe094-60f7-4eeb-b2fd-f048b5949d43" />
+<p align = center><img width="705" height="947" alt="HUD-legend" src="https://github.com/user-attachments/assets/93abe094-60f7-4eeb-b2fd-f048b5949d43" /></p>
