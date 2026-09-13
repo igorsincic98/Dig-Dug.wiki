@@ -1,4 +1,3 @@
 Un élément novateur à l'époque était un level design malléable, le joueur pouvant creuser son propre chemin à travers l'écran créant ainsi son propre labyrinthe, son propre niveau. Les seuls éléments pré-existants sur l'écran sont les ennemis du niveau, ainsi que leur tunnel de trois cases de longueurs, verticales ou horizontales, des rochers (de 3 à 5) ainsi que le tunnel d'entrée pour Dig Dug.
 <p align = center><img width="300" height="450" alt="Capture d&#39;écran 2026-09-13 145646" src="https://github.com/user-attachments/assets/8076bcbe-54b7-4e13-90f4-75e05917c428" />
-<img width="300" height="450" alt="Capture d&#39;écran 2026-09-13 145711" src="https://github.com/user-attachments/assets/56e24be5-5181-4d89-8716-9c31e3233413" />
 <img width="300" height="450" alt="Capture d&#39;écran 2026-09-13 145750" src="https://github.com/user-attachments/assets/5e1f946d-0d49-45c8-8bf0-5689f4ab1292" /></p>
