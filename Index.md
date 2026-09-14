@@ -15,7 +15,6 @@
   - [Vegetable Treats](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-vegetable-treats)
 * [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
 
-## Fin de partie
 
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"></div>
 ## Univers
