@@ -6,4 +6,4 @@ Pour éliminer les ennemis il suffit de les **attaquer avec une pompe à air et 
 
 La zone de jeu est **verticale**, une petite partie supérieure représente la surface, décorée de fleurs représentant le niveau actuel. Le reste de l'écran représente une vue de profil des couches souterraines. Le jeu a été initialement développé pour **la borne d'Arcade Galaga de Namco**.
 
-Un mode deux joueurs est disponible mais les joueurs ne jouent pas en même temps, à la place, ils doivent se passer les contrôles lorsqu'un joueur perd une vie.
+**Un mode deux joueurs est disponible** mais les joueurs ne jouent pas en même temps, à la place, ils doivent se passer les contrôles lorsqu'un joueur perd une vie.
