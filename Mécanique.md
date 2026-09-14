@@ -19,12 +19,13 @@ Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui p
 
 <p align = center><img width="50" height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857" /></p>
 <p align = center><b>Rocher</b></p>
-Les rochers sont statiques, ils sont préchargés en fonction du niveau, 3 à 5 rochers par niveau. Ils ne bougent que lorsque le terrain directement en dessous d'eux est creusé, à ce moment là il y a un léger délai de quelques secondes puis le rocher chute dans le tunnel vertical creusé en-dessous de lui et traverse le sol 
+Les rochers sont statiques, ils sont préchargés en fonction du niveau, 3 à 5 rochers par niveau. Ils ne bougent que lorsque le terrain directement en dessous d'eux est creusé, à ce moment là il y a un léger délai de quelques secondes puis le rocher chute dans le tunnel vertical creusé en-dessous de lui et traverse tout sol de faible épaisseur.
 
 
 ## Score
 
-Il y a peu de source de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peut importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve.
+Il y a peu de source de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peut importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois les 10.000 points atteint, le joueur gagne une vie supplémentaire, puis en gagne une nouvelle 30.000 points plus tard. Le palier de gain de vie continue d'augmenter exponentiellement.
 
 <p align =  center><div><img height ="500" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "500" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
 
+Un rocher lâché sur un ennemi rapporte bien plus de point qu'une élimination classique.
