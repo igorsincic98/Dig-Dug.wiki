@@ -16,12 +16,13 @@ Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'élimi
 ### Élimination des énnemis
 Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'.
 
-<p align = center><b>Rocher</b></p>
-<p align = center><div><img src="https://github.com/user-attachments/assets/11e3059f-963c-4c3d-aab5-29f18cbb29b4" /></p><div>
 
+<p align = center><img width="50" height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857" /></p>
+<p align = center><b>Rocher</b></p>
+Les rochers sont statiques, ils sont préchargés en fonction du niveau, 3 à 5 rochers par niveau
 
 ## Score
 
 Il y a peu de source de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peut importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve.
 
-<p align =  center><img width="1024" height="691" alt="Valeurs-score-Dig-Dug" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /></p>
+<p align =  center><img src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /></p>
