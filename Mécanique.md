@@ -48,7 +48,7 @@ Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un t
 
 
 
-<div align=center><h3> Bonus Légumes </h3></div>
+<div align=center><h3> Bonus Légume </h3></div>
 
 <p align=center>Les Bonus Légumes apparaissent au centre du niveau après avoir fait tomber 2 rochers. Il en existe plusieurs et ils donnent un certain score en plus après les avoir ramassés par le joueur. 1 seul peut apparaître par niveau.</p>
 
