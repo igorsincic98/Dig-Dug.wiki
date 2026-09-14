@@ -33,7 +33,7 @@ Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'élimi
 
 ## Élimination des énnemis
 
-<p align=justify>Dig Dug a <b>une petite pompe à air</b> qu'il peut utiliser en lançant le tuyau devant lui pour <b>gonfler les ennemis proches<b>, en gonflant, l'ennemi implose après plusieurs coups de pompe et donne un <b>score selon la couche où l'ennemi est éliminé</b>.<i>voir tableau des scores*</i>.<br><br>
+<p align=justify>Dig Dug a <b>une petite pompe à air</b> qu'il peut utiliser en lançant le tuyau devant lui pour <b>gonfler les ennemis proches</b>, en gonflant, l'ennemi implose après plusieurs coups de pompe et donne un <b>score selon la couche où l'ennemi est éliminé</b>.<i>voir tableau des scores*</i>.<br><br>
 Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dégonfler, <b>pendant cette période l'ennemi est immobile</b> et reprendra ça course une fois totalement dégonflé</p>
 
 ## Élément interactif
