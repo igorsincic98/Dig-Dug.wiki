@@ -21,17 +21,17 @@ Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en
 
 
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749"><img src="https://static.wikia.nocookie.net/digdug/images/3/3d/Fygar_Ac.gif/revision/latest?cb=20230412025437"></div>
-<p align=center><b>Fygars</b><br>
 
+<p align=center><b>Fygars</b><br>
 Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flamme peuvent traverser les fines parois et être seulement utilisé en verticale.</p>
 
 
 
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"><img src="https://static.wikia.nocookie.net/digdug/images/6/64/Pooka_Ac.gif/revision/latest?cb=202304110418585"></div>
+
 <p align=center><b>Pooka</b><br>
-
 Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'éliminer. Si il suis le joueur pendant un certain temps, il augmentera ça vitesse.
-
+</p>
 
 
 ### Élimination des énnemis
