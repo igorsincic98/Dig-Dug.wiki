@@ -17,7 +17,7 @@ Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'élimi
 Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'.
 
 
-<p align = center><img width="50" height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857" /></p>
+<p align = center><img height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857" /></p>
 <p align = center><b>Rocher</b></p>
 Les rochers sont statiques, ils sont préchargés en fonction du niveau, 3 à 5 rochers par niveau. Ils ne bougent que lorsque le terrain directement en dessous d'eux est creusé, à ce moment là il y a un léger délai de quelques secondes puis le rocher chute dans le tunnel vertical creusé en-dessous de lui et traverse tout sol de faible épaisseur.
 
