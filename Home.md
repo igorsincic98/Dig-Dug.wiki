@@ -16,6 +16,7 @@
   - [Bonus Légume](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-bonus-l%C3%A9gume-)
 * [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
 ### [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
+### [Sound Design](https://github.com/igorsincic98/Dig-Dug/wiki/Sound-Design)
 ### [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
 
 <hr>
