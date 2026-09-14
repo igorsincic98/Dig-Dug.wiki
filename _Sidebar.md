@@ -1,4 +1,4 @@
-### [Index](https://github.com/igorsincic98/Dig-Dug/wiki/Index)
+### [Index](https://github.com/igorsincic98/Dig-Dug/wiki/Home)
 ### [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
 ### [Interface](https://github.com/igorsincic98/Dig-Dug/wiki/Interface)
 ### [Mécanique](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique)
