@@ -4,5 +4,7 @@
 
 L'environnement suit la même logique tout le long du jeu, différente strate souterraine dont les couleurs changent tous les quatre niveaux, ainsi qu'une zone de surface où des fleurs poussent, leur nombre et type représentant le niveau actuel.</p>
 
-<p align = center><div><img width="350" src="https://github.com/user-attachments/assets/b92dfed0-eefd-4412-a9a1-9c8d78371a37" /><img width="350" src="https://github.com/user-attachments/assets/944dc97d-e988-4619-b014-ca636748ad22" /></p><div>
+<div align = center><img height="350" src="https://github.com/user-attachments/assets/21836c24-1fb3-4e29-a11c-55712a53cf7e" /><img height="350" src="https://github.com/user-attachments/assets/cb349d62-3803-41f7-b4ec-f9206203d801" /><img height ="350" src="https://github.com/user-attachments/assets/b43bd29a-18e1-47ba-b536-528e1ab53ba3" /><div>
+
+
 
