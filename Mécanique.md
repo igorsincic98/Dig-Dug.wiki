@@ -7,9 +7,9 @@
 
 ## Ennemis
 <p align=justify>
-Il y a 2 types d'ennemis patrouillant dans des tunnels, présents dès le début du niveau. Ils ont 2 possibilités pour en sortir : 
-1 - Si le joueur creuse et atteint le tunnel où se trouve l'ennemi. 
-2 - Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autres tunnels. 
+Il y a 2 types d'ennemis patrouillant dans des tunnels, présents dès le début du niveau. Ils ont 2 possibilités pour en sortir :<br><br> 
+1 - Si le joueur creuse et atteint le tunnel où se trouve l'ennemi.<br>
+2 - Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autres tunnels.<br><br> 
 Une fois libéré, il va se diriger vers le joueur soit en mode fantôme, soit en utilisant les tunnels creusés par le joueur, dans ce cas de figure, l'ennemi va patrouiller dans le tunnel, puis prendre en chasse le joueur quand il le trouvera.  Les ennemis ont un spawn défini pour chaque niveau. Ils spawnent avec des tunnels sous terre et font tous la même taille. À noter qu'il peut y avoir un maximum de 6 tunnels par niveau et qu'il peut y avoir jusqu'à 2 ennemis par tunnel.</p><br>
 
 
@@ -33,7 +33,8 @@ Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'élimi
 
 ## Élimination des énnemis
 
-<p align=justify>Dig Dug a une petite pompe qu'il peut utiliser en lançant le tuyau devant lui pour gonfler les ennemis proches, en gonflant, l'ennemi implose et donne un score selon la couche où l'ennemi est éliminé, <i>voir tableau des scores*</i>.</p>
+<p align=justify>Dig Dug a une petite pompe à air qu'il peut utiliser en lançant le tuyau devant lui pour gonfler les ennemis proches, en gonflant, l'ennemi implose après plusieurs coups de pompe et donne un score selon la couche où l'ennemi est éliminé.<i>voir tableau des scores*</i>.<br><br>
+Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dégonfler, pendant cette période l'ennemi est immobile et reprendra ça course une fois totalement dégonflé</p>
 
 ## Élément interactif
 
@@ -41,7 +42,8 @@ Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'élimi
 <div align=center><h3>Les rochers</h3></div>
 
 <p align=center>
-Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il peut apparaître entre 3 et 5 rochers par niveau. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme un obstacle. Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i>voir tableau des score*</i>. À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
+Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il peut apparaître entre 3 et 5 rochers par niveau. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme un obstacle.<br><br>
+Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i>voir tableau des score*</i>. Le joueur peut retenir le rocher en se mettant juste en dessou pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
 </p>
 
 
