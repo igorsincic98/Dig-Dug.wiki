@@ -48,69 +48,79 @@ Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un t
 
 
 
-<div align=center><h3> Vegetable Treats</h3></div>
+<div align=center><h3> Bonus Légumes </h3></div>
 
-<p align=center>Les Vegetable Treats apparaissent au centre du niveau après avoir fait tomber 2 rochers. Il en existe plusieurs et ils donnent un certain score en plus après les avoir ramassés par le joueur. 1 seul peut apparaître par niveau.</p>
+<p align=center>Les Bonus Légumes apparaissent au centre du niveau après avoir fait tomber 2 rochers. Il en existe plusieurs et ils donnent un certain score en plus après les avoir ramassés par le joueur. 1 seul peut apparaître par niveau.</p>
 
 <table align=center>
-<tbody><tr>
-<td>Carrrot
+<tbody>
+
+<tr>
+<td><b>Nom du légume</b>
+</td>
+<td><b>Icône</b>
+</td>
+<td><b>Score</b>
+</td></tr>
+
+<tr>
+<td>Carrotte
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051" class="mw-file-description image"><img alt="Carrot" src="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Carrot.png" data-image-key="Carrot.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051"></a></span>
 </td>
 <td>400
 </td></tr>
 <tr>
-<td>Turnip
+<td>Navet
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144" class="mw-file-description image"><img alt="Turnip" src="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Turnip.png" data-image-key="Turnip.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144"></a></span>
 </td>
 <td>600
 </td></tr>
 <tr>
-<td>Mushroom
+<td>Champignon
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227" class="mw-file-description image"><img alt="Mushroom" src="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Mushroom.png" data-image-key="Mushroom.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227"></a></span>
 </td>
 <td>800
 </td></tr>
 <tr>
-<td>Cucumber
+<td>Comcombre
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358" class="mw-file-description image"><img alt="Pickle" src="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Pickle.png" data-image-key="Pickle.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358"></a></span>
 </td>
 <td>1000
 </td></tr>
 <tr>
-<td>Eggplant
+<td>Aubergine
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431" class="mw-file-description image"><img alt="Eggplant" src="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Eggplant.png" data-image-key="Eggplant.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431"></a></span>
 </td>
 <td>2000
 </td></tr>
 <tr>
-<td>Green Pepper
+<td>Poivron vert
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647" class="mw-file-description image"><img alt="Bellpepper" src="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Bellpepper.png" data-image-key="Bellpepper.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647"></a></span>
 </td>
 <td>3000
 </td></tr>
 <tr>
-<td>Tomato
+<td>Tomate
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938" class="mw-file-description image"><img alt="Tomato" src="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Tomato.png" data-image-key="Tomato.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938"></a></span>
 </td>
 <td>4000
 </td></tr>
 <tr>
-<td>Garlic
+<td>Ail
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017" class="mw-file-description image"><img alt="Garlic" src="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Garlic.png" data-image-key="Garlic.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017"></a></span>
 </td>
 <td>5000
 </td></tr>
 <tr>
-<td>Water Melon
+<td>Pastèque
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219" class="mw-file-description image"><img alt="Watermelon" src="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Watermelon.png" data-image-key="Watermelon.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219"></a></span>
 </td>
@@ -124,7 +134,7 @@ Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un t
 <td>7000
 </td></tr>
 <tr>
-<td>Pineapple
+<td>Ananas
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602" class="mw-file-description image"><img alt="Pineapple" src="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Pineapple.png" data-image-key="Pineapple.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602"></a></span>
 </td>
