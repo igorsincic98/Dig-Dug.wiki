@@ -9,7 +9,7 @@
 * [Élimination des énnemis](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#%C3%A9limination-des-%C3%A9nnemis)
 * [Élément interactif](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#%C3%A9l%C3%A9ment-interactif)
   - [Les rochers](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#les-rochers)
-  - [Bonus Légume](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-bonus-légume)
+  - [Bonus Légume](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-bonus-l%C3%A9gume-)
 * [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
 ### [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
 ### [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
