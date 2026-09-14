@@ -2,7 +2,7 @@
 
 Dig Dug est un jeu de maze-arcade avec une mécanique novatrice : **pouvoir creuser son propre labyrinthe**, le joueur créant ainsi son propre level design. Le but du jeu est **d'éliminer tous les ennemis de chaque niveau et d'obtenir le meilleur score**.
 
-<div align = centre><div><img width="90" height="90" alt="Carrot" src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4"><div>
+<div><p align=centre><img width="90" height="90" alt="Carrot" src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4"></p><div>
 
 Pour éliminer les ennemis il suffit de les **attaquer avec une pompe à air et les faire exploser en appuyant à répétition la touche d'attaque**. Une fois tous les ennemis du niveau éliminés, le niveau prend fin et le suivant se lance. Le jeu contient **99 niveaux différents**, les niveaux bouclent tous les 100 niveaux puis prennent fin à la limite de la mémoire qu'est le 256ème niveau.
 
