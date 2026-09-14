@@ -26,5 +26,5 @@ Les rochers sont statiques, ils sont préchargés en fonction du niveau, 3 à 5 
 
 Il y a peu de source de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peut importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve.
 
-<p align =  center><div><img height ="600" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
+<p align =  center><div><img height ="500" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "500" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
 
