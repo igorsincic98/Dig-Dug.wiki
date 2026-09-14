@@ -1,4 +1,5 @@
 **Bienvenue sur le Game Design Document de Dig Dug. Vous pouvez trouver, ci-dessus, une index des différentes pages du GDD.**
+<hr>
 
 # Index : 
 
@@ -14,7 +15,8 @@
   - [Les rochers](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#les-rochers)
   - [Vegetable Treats](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-vegetable-treats)
 * [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
+## [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
+## [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
 
-
+<hr>
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"><img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035"></div>
-## Univers
