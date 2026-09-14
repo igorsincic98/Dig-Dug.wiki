@@ -1,4 +1,4 @@
-<p align = justify>L'interface du jeu est minimaliste. Il n'y a que quatre informations importante durant la partie :
+<p align = justify>L'interface du jeu est minimaliste. Il y a quatre informations importante durant la partie :
 
 1. Le High Score, situé au centre en haut de l'écran, le score le plus haut enregistré sur la machine.
 
