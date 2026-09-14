@@ -1,16 +1,16 @@
 # Mécanique
 ## Déplacement
 
-<p align=justify>Le personnage de Dig Dug peut se déplacer horizontalement et verticalement sous terre dans la zone affiché, sauf si il rencontre un roché sur sa route. En se déplaçant celui-ci creuse des galeries automatiquement en avançant. À noter qu'il ne peut se déplacer qu'a l'ohrizontale à la surface. Une fois les tunnels creusés ils sont empruntable par le personnage et les ennemis.</p>
+<p align=justify>Le personnage de Dig Dug peut se déplacer horizontalement et verticalement sous terre dans la zone affichée, sauf s'il rencontre un rocher sur sa route. En se déplaçant, celui-ci creuse des galeries automatiquement en avançant. À noter qu'il ne peut se déplacer qu'à l'horizontale à la surface. Une fois les tunnels creusés, ils sont empruntables par le personnage et les ennemis.</p>
 
 
 
 ## Ennemis
 <p align=justify>
-il y a 2 type ennemis patrouillant dans des tunnels présent dès le début du niveau. Ils ont 2 possibilité pour en sortir : <br><br>
-1 - Si le joueur creuse et atteint le tunnel ou ce trouve l'ennemie. <br>
-2 - Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autre tunnel. <br> <br>
-Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en utilisant les tunnels creusés par le joueur, dans se cas de figure, l'ennemi va patrouiller dans le tunnel puis prendre en chasse le joueur quand il le trouvera. <br><br> Les ennemis ont un spawn défini pour chaque niveau, Ils spawn avec des tunnels sous terre et font tous la meme taille. À noter qu'il peut il y avoir maximum 6 tunnel par niveau et qu'il peut y avcoir jusqu'à 2 ennemi par tunnel.</p><br>
+Il y a 2 types d'ennemis patrouillant dans des tunnels, présents dès le début du niveau. Ils ont 2 possibilités pour en sortir : 
+1 - Si le joueur creuse et atteint le tunnel où se trouve l'ennemi. 
+2 - Au bout d'un certain temps, l'ennemi peut passer en mode fantôme et traverser la terre pour atteindre d'autres tunnels. 
+Une fois libéré, il va se diriger vers le joueur soit en mode fantôme, soit en utilisant les tunnels creusés par le joueur, dans ce cas de figure, l'ennemi va patrouiller dans le tunnel, puis prendre en chasse le joueur quand il le trouvera.  Les ennemis ont un spawn défini pour chaque niveau. Ils spawnent avec des tunnels sous terre et font tous la même taille. À noter qu'il peut y avoir un maximum de 6 tunnels par niveau et qu'il peut y avoir jusqu'à 2 ennemis par tunnel.</p><br>
 
 
 
@@ -18,7 +18,7 @@ Une fois libéré il va se diriger vers le joueur soit en mode fantôme, soit en
 <div align=center><h3>Fygars</h3></div>
 
 <p align=center>
-Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flamme peuvent traverser les fines parois et être seulement utilisé en verticale.</p>
+Fygars peut cracher des flammes à certains moments qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flammes peuvent traverser les fines parois et être seulement utilisées à la verticale.</p>
 
 
 
@@ -26,29 +26,29 @@ Fygars peut cracher des flammes à certain moment qui peuvent toucher le joueur 
 <div align=center><h3>Pooka</h3></div>
 
 <p align=center>
-Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'éliminer. Si il suis le joueur pendant un certain temps, il augmentera ça vitesse.
+Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'éliminer. S'il suit le joueur pendant un certain temps, il augmentera sa vitesse.
 </p>
 
 
 
 ## Élimination des énnemis
 
-<p align=justify>Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'ennemi implose et donne un score selon la couche ou l'ennemie est éliminé <i>voir tableau des score</i>*.</p>
+<p align=justify>Dig Dug a une petite pompe qu'il peut utiliser en lançant le tuyau devant lui pour gonfler les ennemis proches, en gonflant, l'ennemi implose et donne un score selon la couche où l'ennemi est éliminé, <i>voir tableau des scores*</i>.</p>
 
-## Ellement interragisable
+## Élément interactif
 
 <div align=center><img height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857"><img src="https://static.wikia.nocookie.net/digdug/images/a/a4/NCV2-DD_Rock.gif/revision/latest?cb=20260906182531"></div>
 <div align=center><h3>Les rochers</h3></div>
 
 <p align=center>
-Les rochers sont des objets qui, comme pour les ennemis, ont un spawn défini pour chaque niveau et peuvent apparaitre entre 3 à 5 rochers par niveau. Ils ont la capacité de ne pas être creusé et traversé par le joueur et est considéré comme un obstacle. Néanmoins, les rochers peuvent être servit pour éliminer les ennemis, si une galerie est creuser sufisament proche en dessou d'un rocher, celui-ci va tomber dans la galerie sous lui et peut écraser les ennemis présent sur ça trajectoire. À l'élimination de ou des ennnemis, le joueur reçoit un score <i>voir tableau des score*</i>. À noter qu'il peut aussi écraser le joueur si il ne s'écarte pas assez vite de la trajectoire du rocher. <br><br>Si de fine parois entre 2 tunnel sont présent sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
+Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il peut apparaître entre 3 et 5 rochers par niveau. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme un obstacle. Néanmoins, les rochers peuvent être servis pour éliminer les ennemis, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i>voir tableau des score*</i>. À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
 </p>
 
 
 
 <div align=center><h3> Vegetable Treats</h3></div>
 
-<p align=center>Les Vegetable Treats apparaissent au centre du niveau après avoir fait tomber 2 rochers. il en existe plusieur et Vegetable Treats qui donne un certain score en plus après l'avoir ramasser par le joueur. 1 seul peut apparaitre par niveau.</p>
+<p align=center>Les Vegetable Treats apparaissent au centre du niveau après avoir fait tomber 2 rochers. Il en existe plusieurs et ils donnent un certain score en plus après les avoir ramassés par le joueur. 1 seul peut apparaître par niveau.</p>
 
 <table align=center>
 <tbody><tr>
@@ -134,7 +134,7 @@ Les rochers sont des objets qui, comme pour les ennemis, ont un spawn défini po
 
 ## Score
 
-Il y a peu de source de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peut importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois les 10.000 points atteint, le joueur gagne une vie supplémentaire, puis en gagne une nouvelle 30.000 points plus tard. Le palier de gain de vie continue d'augmenter exponentiellement.
+Il y a peu de sources de point, on peut en compter deux principales : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peu importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois les 10.000 points atteint, le joueur gagne une vie supplémentaire, puis en gagne une nouvelle 30.000 points plus tard. Le palier de gain de vie continue d'augmenter exponentiellement.
 
 <p align =  center><div><img height ="500" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "500" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
 
