@@ -37,101 +37,102 @@ Pooka se déplace en suivant le joueur jusqu'à se qu'il le touche pour l'élimi
 
 ### Élimination des énnemis
 
-Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'ennemi implose et donne un score *voir tableau des score\**.
+Dig Dug à une petite pompe qui peut utiliser en lançant le tuyaut devant lui pour gonflet les énnemis proche, en gonflant l'ennemi implose et donne un score selon la couche ou l'ennemie est éliminé *voir tableau des score\**.
 
-### Rocher
+### Ellement interragisable
 
-Les rochers sont des objets qui, comme pour les ennemis, ont un spawn défini pour chaque niveau et peuvent apparaitre entre 3 à 5 rocher par niveau. Ils ont la capacité de ne pas être creusé et traversé par le joueur et est considéré comme un obstacle. Néanmoins, les rochers peuvent être servit pour éliminer les ennemis, si une galerie est creuser sufisament proche en dessou d'un rocher, celui-ci va tomber dans la galerie sous lui et peut écraser les ennemis présent sur ça trajectoire. À l'élimination de ou des ennnemis, le joueur reçoit un score *voir tableau des score\**. À noter qu'il peut aussi écraser le joueur si il ne s'écarte pas assez vite de la trajectoire du rocher. <br><br>Si de fine parois entre 2 tunnel sont présent sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
-<div><img src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857"><img src="https://static.wikia.nocookie.net/digdug/images/a/a4/NCV2-DD_Rock.gif/revision/latest?cb=20260906182531"></div>
+<div align=center><img height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857"><img src="https://static.wikia.nocookie.net/digdug/images/a/a4/NCV2-DD_Rock.gif/revision/latest?cb=20260906182531"></div>
+
+<p align=center><b>Les rochers</b><br>
+Les rochers sont des objets qui, comme pour les ennemis, ont un spawn défini pour chaque niveau et peuvent apparaitre entre 3 à 5 rochers par niveau. Ils ont la capacité de ne pas être creusé et traversé par le joueur et est considéré comme un obstacle. Néanmoins, les rochers peuvent être servit pour éliminer les ennemis, si une galerie est creuser sufisament proche en dessou d'un rocher, celui-ci va tomber dans la galerie sous lui et peut écraser les ennemis présent sur ça trajectoire. À l'élimination de ou des ennnemis, le joueur reçoit un score <i>voir tableau des score*</i>. À noter qu'il peut aussi écraser le joueur si il ne s'écarte pas assez vite de la trajectoire du rocher. <br><br>Si de fine parois entre 2 tunnel sont présent sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
+</p>
 
 
 
-### Vegetable Treats
+<div align=center><p><b>Vegetable Treats</b></p></div>
 
-Les Vegetable Treats apparaissent au centre du niveau après avoir fait tomber 2 rocher. il en existe plusieur et Vegetable Treats qui donne un certain score en plus après l'avoir ramasser par le joueur. 1 seul peut apparaitre par niveau.
+<p align=center>Les Vegetable Treats apparaissent au centre du niveau après avoir fait tomber 2 rochers. il en existe plusieur et Vegetable Treats qui donne un certain score en plus après l'avoir ramasser par le joueur. 1 seul peut apparaitre par niveau.</p>
 
-<table class="fandom-table">
-<caption>Vegetable Treats
-</caption>
+<table align=center>
 <tbody><tr>
 <td>Carrrot
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051" class="mw-file-description image"><img alt="Carrot" src="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Carrot.png" data-image-key="Carrot.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/c/c3/Carrot.png/revision/latest?cb=20230418004051"></a></span>
 </td>
-<td>Worth 400 Points
+<td>400
 </td></tr>
 <tr>
 <td>Turnip
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144" class="mw-file-description image"><img alt="Turnip" src="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Turnip.png" data-image-key="Turnip.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/b/b7/Turnip.png/revision/latest?cb=20230418004144"></a></span>
 </td>
-<td>Worth 600 Points
+<td>600
 </td></tr>
 <tr>
 <td>Mushroom
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227" class="mw-file-description image"><img alt="Mushroom" src="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Mushroom.png" data-image-key="Mushroom.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/8c/Mushroom.png/revision/latest?cb=20230418004227"></a></span>
 </td>
-<td>Worth 800 Points
+<td>800
 </td></tr>
 <tr>
 <td>Cucumber
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358" class="mw-file-description image"><img alt="Pickle" src="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element lazyloaded" data-image-name="Pickle.png" data-image-key="Pickle.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/7/71/Pickle.png/revision/latest?cb=20230418004358"></a></span>
 </td>
-<td>Worth 1,000 Points
+<td>1000
 </td></tr>
 <tr>
 <td>Eggplant
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431" class="mw-file-description image"><img alt="Eggplant" src="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Eggplant.png" data-image-key="Eggplant.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/8f/Eggplant.png/revision/latest?cb=20230418004431"></a></span>
 </td>
-<td>Worth 2,000 Points
+<td>2000
 </td></tr>
 <tr>
 <td>Green Pepper
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647" class="mw-file-description image"><img alt="Bellpepper" src="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Bellpepper.png" data-image-key="Bellpepper.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/8/81/Bellpepper.png/revision/latest?cb=20230418011647"></a></span>
 </td>
-<td>Worth 3,000 Points
+<td>3000
 </td></tr>
 <tr>
 <td>Tomato
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938" class="mw-file-description image"><img alt="Tomato" src="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Tomato.png" data-image-key="Tomato.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/9/9d/Tomato.png/revision/latest?cb=20230418011938"></a></span>
 </td>
-<td>Worth 4,000 Points
+<td>4000
 </td></tr>
 <tr>
 <td>Garlic
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017" class="mw-file-description image"><img alt="Garlic" src="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Garlic.png" data-image-key="Garlic.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/c/cc/Garlic.png/revision/latest?cb=20230418012017"></a></span>
 </td>
-<td>Worth 5,000 Points
+<td>5000
 </td></tr>
 <tr>
 <td>Water Melon
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219" class="mw-file-description image"><img alt="Watermelon" src="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Watermelon.png" data-image-key="Watermelon.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/0/06/Watermelon.png/revision/latest?cb=20230418012219"></a></span>
 </td>
-<td>Worth 6,000 Points
+<td>6000
 </td></tr>
 <tr>
 <td>Galaxian
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/0/09/Galaxian.png/revision/latest?cb=20230418012326" class="mw-file-description image"><img alt="Galaxian" src="https://static.wikia.nocookie.net/digdug/images/0/09/Galaxian.png/revision/latest?cb=20230418012326" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Galaxian.png" data-image-key="Galaxian.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/0/09/Galaxian.png/revision/latest?cb=20230418012326"></a></span>
 </td>
-<td>Worth 7,000 Points
+<td>7000
 </td></tr>
 <tr>
 <td>Pineapple
 </td>
 <td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602" class="mw-file-description image"><img alt="Pineapple" src="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element ls-is-cached lazyloaded" data-image-name="Pineapple.png" data-image-key="Pineapple.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/digdug/images/f/fb/Pineapple.png/revision/latest?cb=20230418012602"></a></span>
 </td>
-<td>Worth 8,000 Points
+<td>8000
 </td></tr></tbody></table>
 
-À noter que les Vegetable Treats disparraissent 10 seconde après avoir spawn si le joueur ne les rammasse pas.
+<p align=center>À noter que les Vegetable Treats disparraissent 10 seconde après avoir spawn si le joueur ne les rammasse pas.</p>
 
 
 ## Fin de partie
