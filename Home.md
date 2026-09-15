@@ -8,7 +8,8 @@
 ### 1. [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
 ### 2. [Interface](https://github.com/igorsincic98/Dig-Dug/wiki/Interface)
 ### 3. [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
-### 4. [Mécanique](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique)
+### 4. [Boucle de gameplay](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay)
+### 5. [Mécanique](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique)
 * 1. [Déplacement](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#d%C3%A9placement)
 * 2. [Ennemis](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#ennemis)
   - 1. [Fygars](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#fygars)
@@ -18,8 +19,8 @@
   - 1. [Les rochers](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#les-rochers)
   - 2. [Bonus Légume](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-bonus-l%C3%A9gume-)
 * 5. [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
-### 5. [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
-### 6. [Sound Design](https://github.com/igorsincic98/Dig-Dug/wiki/Sound-Design)
+### 6. [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
+### 7. [Sound Design](https://github.com/igorsincic98/Dig-Dug/wiki/Sound-Design)
 
 <hr>
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749">   <img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035">   <img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035">   <img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749"></div>
