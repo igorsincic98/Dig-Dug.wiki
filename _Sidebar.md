@@ -5,6 +5,7 @@
 1. [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
 1. [Interface](https://github.com/igorsincic98/Dig-Dug/wiki/Interface)
 1. [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
+1. [Boucle de gameplay](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay)
 1. [Mécanique](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique)
      1. [Déplacement](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#d%C3%A9placement)
      1. [Ennemis](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#ennemis)
