@@ -3,3 +3,9 @@ Musicalement, le jeu propose une mélodie dynamique et enjouée qui ne se joue q
 
 
 Les effets sonores accompagnent l'animation d'attaque, l'élimination des ennemis, l'attaque des Fygars, le ramassage des Bonus Légumes, la chute de rocher et l'élimination d'ennemis par rocher.
+
+https://github.com/user-attachments/assets/bbac800b-ecd1-4aa9-af0b-eb464ee61646
+
+
+https://github.com/user-attachments/assets/cd547aee-45d4-4407-98e9-5b5b291064ba
+
