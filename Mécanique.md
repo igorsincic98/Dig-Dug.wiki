@@ -42,7 +42,7 @@ Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dég
 
 <p align=justify>
 Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il <b>peut apparaître entre 3 et 5 rochers par niveau</b>. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme <b>un obstacle</b>.<br><br>
-Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i><a href="#score">voir tableau des score*</a></i>. <b>Le joueur peut retenir le rocher en se mettant juste en dessou</b> pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
+Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i><a href="#score">(voir tableau des score)*</a></i>. <b>Le joueur peut retenir le rocher en se mettant juste en dessou</b> pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
 </p>
 
 
@@ -56,7 +56,10 @@ Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, 
 
 ## Score
 
-Il y a peu de sources de point, on peut en compter <b>deux principales</b> : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peu importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois <b>les 10.000 points atteint, le joueur gagne une vie supplémentaire</b>, puis en gagne une nouvelle <b>30.000</b> points plus tard, puis enfin, <b>tous les 40.000 points</b> jusqu'à ce que le joueur ait 9 vies, après ce palier atteint, le joueur ne recevra plus de vie bonus. <b>Un rocher lâché sur un ennemi rapporte bien plus de point qu'une élimination classique.</b>
+Il y a peu de sources de point, on peut en compter <b>deux principales</b> : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peu importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve.
+### Gain de vie
+
+Une fois <b>les 10.000 points atteint, le joueur gagne une vie supplémentaire</b>, puis en gagne une nouvelle <b>30.000</b> points plus tard, puis enfin, <b>tous les 40.000 points</b> jusqu'à ce que le joueur ait 9 vies, après ce palier atteint, le joueur ne recevra plus de vie bonus. <b>Un rocher lâché sur un ennemi rapporte bien plus de point qu'une élimination classique.</b>
 
 <div align=center><h3>Représentation des couches souterraines et tableau des scores d'ennemi</h3></div><p align =  center><div><img height ="400" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "400" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
 
