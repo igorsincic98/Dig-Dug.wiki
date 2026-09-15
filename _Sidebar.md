@@ -1,4 +1,6 @@
 <p align = center><img alt="Dig_Dug_logo_by_RingoStarr39" src="https://github.com/user-attachments/assets/2ba77c68-fa23-4b80-8b2e-067b38f843a2" /></p>
+<hr>
+
 1. [Index](https://github.com/igorsincic98/Dig-Dug/wiki/)
 1. [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
 1. [Interface](https://github.com/igorsincic98/Dig-Dug/wiki/Interface)
