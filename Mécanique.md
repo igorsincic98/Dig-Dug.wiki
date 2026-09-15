@@ -33,7 +33,7 @@ Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'élimi
 
 ## Élimination des énnemis
 
-<p align=justify>Dig Dug a <b>une petite pompe à air</b> qu'il peut utiliser en lançant le tuyau devant lui pour <b>gonfler les ennemis proches</b>, en gonflant, l'ennemi implose après plusieurs coups de pompe et donne un <b>score selon la couche où l'ennemi est éliminé</b>.<i>voir tableau des scores*</i>.<br><br>
+<p align=justify>Dig Dug a <b>une petite pompe à air</b> qu'il peut utiliser en lançant le tuyau devant lui pour <b>gonfler les ennemis proches</b>, en gonflant, l'ennemi implose après plusieurs coups de pompe et donne un <b>score selon la couche où l'ennemi est éliminé</b>.<i><a href="#score">voir tableau des scores*</a></i>.<br><br>
 Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dégonfler, <b>pendant cette période l'ennemi est immobile</b> et reprendra ça course une fois totalement dégonflé</p>
 
 ## Élément interactif
@@ -43,7 +43,7 @@ Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dég
 
 <p align=center>
 Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il <b>peut apparaître entre 3 et 5 rochers par niveau</b>. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme <b>un obstacle</b>.<br><br>
-Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i>voir tableau des score*</i>. <b>Le joueur peut retenir le rocher en se mettant juste en dessou</b> pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
+Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i><a href="#score">voir tableau des score*</a></i>. <b>Le joueur peut retenir le rocher en se mettant juste en dessou</b> pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
 </p>
 
 
