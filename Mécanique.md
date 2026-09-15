@@ -51,6 +51,22 @@ Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, 
 
 <p align=justify>Les Bonus Légumes apparaissent <b>au centre du niveau</b> après avoir fait <b>tomber 2 rochers</b>. Il en existe plusieurs et ils donnent un certain score en plus après les avoir ramassés par le joueur. <b>1 seul peut apparaître par niveau</b>.</p>
 
+
+
+
+## Score
+
+Il y a peu de sources de point, on peut en compter <b>deux principales</b> : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peu importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois <b>les 10.000 points atteint, le joueur gagne une vie supplémentaire</b>, puis en gagne une nouvelle <b>30.000</b> points plus tard, puis enfin, <b>tous les 40.000 points</b> jusqu'à ce que le joueur ait 9 vies, après ce palier atteint, le joueur ne recevra plus de vie bonus. <b>Un rocher lâché sur un ennemi rapporte bien plus de point qu'une élimination classique.</b>
+
+<div align=center><h3>Représentation des couches souterraines et tableau des scores d'ennemi</h3></div><p align =  center><div><img height ="400" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "400" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
+
+<div align=center><h3>Score apporté par un rocher en fonction du nombre d'ennemis écrasés</h3></div>
+
+<p align = center><img src="https://github.com/user-attachments/assets/afcbdd8e-ac24-4190-857f-ef4194a0333c" /></p>
+
+
+<div align=center><h3>Score de chaque légume</h3></div>
+
 <table align=center>
 <tbody>
 
@@ -141,14 +157,3 @@ Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, 
 </td></tr></tbody></table>
 
 <p align=center>À noter que les bonus légumes <b>disparraissent 10 seconde après avoir spawn</b> si le joueur ne les rammasse pas.</p>
-
-
-## Score
-
-Il y a peu de sources de point, on peut en compter <b>deux principales</b> : la quantité de terre creusée et l'élimination d'ennemi. La première est une source à valeur constante, peu importe la strate souterraine creusée, la deuxième est variable en fonction de l'ennemi explosé, l'orientation du tir de la pompe (verticale ou horizontale) ainsi que du niveau souterrain où le joueur se trouve. Une fois <b>les 10.000 points atteint, le joueur gagne une vie supplémentaire</b>, puis en gagne une nouvelle <b>30.000</b> points plus tard, puis enfin, <b>tous les 40.000 points</b> jusqu'à ce que le joueur ait 9 vies, après ce palier atteint, le joueur ne recevra plus de vie bonus. <b>Un rocher lâché sur un ennemi rapporte bien plus de point qu'une élimination classique.</b>
-
-<div align=center><h3>Représentation des couches souterraines et tableau des scores d'ennemi</h3></div><p align =  center><div><img height ="400" src="https://github.com/user-attachments/assets/e0fdbf71-9c65-4e4e-a7c1-8099fb2b9d57" /><img height= "400" src="https://github.com/user-attachments/assets/c70d63ed-df76-4fed-a677-ec66de56585e" /><div></p>
-
-<div align=center><h3>Score apporté par un rocher en fonction du nombre d'ennemis écrasés</h3></div>
-
-<p align = center><img src="https://github.com/user-attachments/assets/afcbdd8e-ac24-4190-857f-ef4194a0333c" /></p>
