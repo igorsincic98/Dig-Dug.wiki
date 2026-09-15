@@ -8,5 +8,5 @@
 
 4. Les <b>vies restantes du joueur</b> en jeu, en <b>bas à gauche de l'écran</b>.
 
-5. Petit élément d'interface temporaire, un texte <i>"Player 1/2 Ready"</i> au centre de l'écran, disparaît une fois que Dig Dug a pris sa place au centre du niveau.</p>
+5. Petit élément d'interface temporaire, un texte <i>"Player 1/2 Ready"</i> <b>au centre de l'écran</b>, disparaît une fois que Dig Dug a pris sa place au centre du niveau.</p>
 <p align = center><img width="705" height="947" alt="HUD-legend" src="https://github.com/user-attachments/assets/93abe094-60f7-4eeb-b2fd-f048b5949d43" /></p>
