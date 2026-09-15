@@ -11,6 +11,7 @@
 ### 4. [Boucle de gameplay](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay)
 * 1. [Début de partie](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay#d%C3%A9but-de-partie)
 * 2. [Gameplay](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay#Gameplay)
+* 3. [Condition de fin de partie](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay#d%C3%A9but-de-partie)](https://github.com/igorsincic98/Dig-Dug/wiki/Boucle-de-gameplay#d%C3%A9but-de-partie)
 ### 5. [Mécanique](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique)
 * 1. [Déplacement](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#d%C3%A9placement)
 * 2. [Ennemis](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#ennemis)
