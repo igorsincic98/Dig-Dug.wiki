@@ -22,6 +22,7 @@
   - 1. [Les rochers](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#les-rochers)
   - 2. [Bonus Légume](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#-bonus-l%C3%A9gume-)
 * 5. [Score](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#score)
+  - 1. [Gain de vie](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#gain-de-vie)
 ### 6. [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
 ### 7. [Sound Design](https://github.com/igorsincic98/Dig-Dug/wiki/Sound-Design)
 
