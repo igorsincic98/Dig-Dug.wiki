@@ -17,8 +17,7 @@ Une fois libéré, il va se diriger vers le joueur soit en mode fantôme, soit e
 <div align=center><img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749"><img src="https://static.wikia.nocookie.net/digdug/images/3/3d/Fygar_Ac.gif/revision/latest?cb=20230412025437"></div>
 <div align=center><h3>Fygars</h3></div>
 
-<p align=center>
-<b>Fygars peut cracher des flammes</b> à certains moments qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flammes peuvent traverser les fines parois et être <b>seulement utilisées à la verticale.</b></p>
+<p align=center><b>Fygars peut cracher des flammes</b> à certains moments qui peuvent toucher le joueur proche devant lui. Il peut également toucher le joueur directement pour l'éliminer. Ses flammes peuvent traverser les fines parois et être <b>seulement utilisées à la verticale.</b></p>
 
 
 
@@ -41,7 +40,7 @@ Si on ne pompe pas suffisamment l'ennemi, va commencer petit à petit à se dég
 <div align=center><img height="50" src="https://static.wikia.nocookie.net/digdug/images/6/6e/BoulderCE.png/revision/latest?cb=20221211013857"><img src="https://static.wikia.nocookie.net/digdug/images/a/a4/NCV2-DD_Rock.gif/revision/latest?cb=20260906182531"></div>
 <div align=center><h3>Les rochers</h3></div>
 
-<p align=center>
+<p align=justify>
 Les rochers sont des objets qui, comme pour les ennemis, ont un point d'apparition défini pour chaque niveau et il <b>peut apparaître entre 3 et 5 rochers par niveau</b>. Ils ont la capacité de ne pas être creusé et traversée par le joueur et sont considéré comme <b>un obstacle</b>.<br><br>
 Néanmoins, les rochers peuvent être servis pour <b>éliminer les ennemis</b>, si un tunnel est creusé suffisamment proche en dessous d'un rocher, celui-ci va tomber dans la galerie sous lui de manière verticale et peut écraser les ennemis présents sur sa trajectoire. À l'élimination des ennemis, le joueur reçoit un score <i><a href="#score">voir tableau des score*</a></i>. <b>Le joueur peut retenir le rocher en se mettant juste en dessou</b> pour temporiser puis se décaler pour que le rocher tombe. <br>À noter qu'il peut aussi écraser le joueur s'il ne s'écarte pas assez vite de la trajectoire du rocher. Si de fines parois entre 2 tunnels sont présentes sur la trajectoire du rocher, il va passer au travers et détruire cette fine couche de terre.
 </p>
