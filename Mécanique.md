@@ -26,7 +26,7 @@ Une fois libéré, il va se diriger vers le joueur soit en mode fantôme, soit e
 <div align=center><h3>Pooka</h3></div>
 
 <p align=center>
-Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'éliminer. S'il suit le joueur pendant un certain temps, il augmentera sa vitesse.
+Pooka se déplace en suivant le joueur jusqu'à ce qu'il le touche pour l'éliminer. S'il suit le joueur pendant un certain temps, <b>il augmentera sa vitesse</b>.
 </p>
 
 
