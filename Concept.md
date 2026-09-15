@@ -1,5 +1,3 @@
-<p align = center><img width="1024" height="327" alt="Dig_Dug_logo_by_RingoStarr39" src="https://github.com/user-attachments/assets/2ba77c68-fa23-4b80-8b2e-067b38f843a2" /></p>
-
 Dig Dug est un jeu de maze-arcade avec une mécanique novatrice : **pouvoir creuser son propre labyrinthe**, le joueur créant ainsi son propre level design. Le but du jeu est **d'éliminer tous les ennemis de chaque niveau et d'obtenir le meilleur score**.
 
 <div align=center><img width="50" alt="Carrot" src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img width="50" src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4" /><img width="50" src="https://github.com/user-attachments/assets/41d287eb-7f0a-42ff-bce3-bec39fdc34f4"></div>
