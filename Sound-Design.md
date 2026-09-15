@@ -1,6 +1,7 @@
-Musicalement, le jeu propose une **mélodie dynamique et enjouée** qui ne se joue que lorsque le joueur se déplace dans le niveau. Cette musique accélère lorsqu'il ne reste qu'un ennemi dans le niveau ou, dans les niveaux plus avancées lorsqu'une certaine quantité de temps s'est écoulée. Les deux autres types de musique sont une introduction au jeu, en début de partie au niveau 1, puis une mélodie concluant chaque niveau une fois que tous les ennemis aient disparus de l'écran.
-
-Les effets sonores accompagnent l'animation d'attaque, l'élimination des ennemis, l'attaque des Fygars, le ramassage des Bonus Légumes, la chute de rocher et l'élimination d'ennemis par rocher.
+<div align = justify>Musicalement, le jeu propose une <b>mélodie dynamique et enjouée</b> qui ne se joue que lorsque <b>le joueur se déplace dans le niveau</b>. Cette musique accélère lorsqu'<b>il ne reste qu'un ennemi dans le niveau</b> ou, dans les niveaux plus avancées lorsqu'<b>une certaine quantité de temps s'est écoulée</b>. Les deux autres types de musique sont une <b>introduction au jeu</b>, en début de partie au niveau 1, puis une <b>mélodie concluant chaque niveau</b>, une fois que tous les ennemis aient disparus de l'écran.
+<br>
+<br>
+Les effets sonores accompagnent <b>l'animation d'attaque, l'élimination des ennemis, l'attaque des Fygars, le ramassage des Bonus Légumes, la chute de rocher et l'élimination d'ennemis par rocher</b>.</div>
 
 ### <div align = center> Extrait de gameplay : début de partie</div>
 
